@@ -1,10 +1,78 @@
 {
   "projects": [
     {
+      "id": "myvoice",
+      "title": "MyVoice",
+      "status": "Experiment",
+      "tags": [
+        "QLoRA",
+        "Small language models",
+        "Evaluation"
+      ],
+      "oneLineProblem": "Can a small language model learn an individual's writing style without losing factual reliability?",
+      "problem": "Personalised drafting requires adapting tone without inventing details or exposing private correspondence.",
+      "targetUser": "An individual exploring a private, locally runnable writing assistant.",
+      "solution": "An experimental pipeline for cleaning historical writing, generating synthetic instructions, fine-tuning a small language model and running it locally.",
+      "architecture": "Email preparation and redaction → synthetic instruction–response pairs → QLoRA adaptation of Qwen3-4B-Instruct → quantized local inference.",
+      "decisions": "Use parameter-efficient fine-tuning on consumer-accessible hardware; mask instruction tokens in the training loss and test whether style can transfer to unfamiliar requests.",
+      "learning": "Understand model adaptation, data preparation, quantization, and how fine-tuning compares with retrieval-based personalisation.",
+      "findings": "Initial interactive testing highlighted possible unsupported details and degraded rewriting behavior. These observations are qualitative, not benchmark results. Training data and model artifacts remain a privacy concern; no personal correspondence is shared here.",
+      "nextSteps": "Audit data privacy and split integrity, establish a held-out evaluation suite, and compare base prompting, retrieval, QLoRA and their combination.",
+      "development": "AI-assisted implementation; independent applied-learning experiment. No public dataset or model download is offered here."
+    },
+    {
+      "id": "motherload-companion",
+      "title": "Mother Load Agent",
+      "status": "Prototype",
+      "tags": [
+        "Agentic",
+        "Companion",
+        "Safety"
+      ],
+      "oneLineProblem": "A quiet companion for the invisible load of early postpartum life.",
+      "problem": "Early motherhood can involve substantial emotional and cognitive load that is hard to articulate. This experiment explores how a non-clinical reflective tool could respond without diagnosis or prescriptive advice.",
+      "targetUser": "Mothers in the first postpartum year who want language and validation for what feels heavy, without judgment or medical framing.",
+      "solution": "A calm, journal-like companion that labels the emotional load using six grounded categories and returns a brief, validating response. The output avoids advice, avoids diagnosis, and focuses on making the user feel seen.",
+      "architecture": "Single-line agentic flow with three nodes: Safety Gatekeeper (binary high-risk scan with early exit), Taxonomy Classifier (maps input to one of six PRD categories), and Validation Writer (quiet, minimal, non-prescriptive response). Configuration lives in JSON brains (safety.json, classifier.json, writer.json) after prototyping in the Antigravity sidebar.",
+      "decisions": "Separated safety, classification and response writing to make each stage inspectable. Constrained responses to short, non-prescriptive reflections; this is an architectural hypothesis, not a guarantee of safety.",
+      "nextSteps": "Compare against a single-prompt baseline, build an independent scenario suite, and evaluate post-generation safety before considering wider use.",
+      "demoLink": "https://motherloadagent.vercel.app/",
+      "narrationId": "project-motherload",
+      "learning": "Explore whether separating safety screening, classification and response generation makes LLM behavior easier to inspect and evaluate.",
+      "findings": "The prototype implements a sequential workflow with an initial safety gate. Its safety and classification quality have not been established through systematic evaluation, and a single-prompt baseline has not been benchmarked. It is not a mental health or clinical service.",
+      "codeLink": "https://github.com/giuffridait/mother_load_agent",
+      "development": "AI-assisted prototype for independent learning."
+    },
+    {
+      "id": "merchforge",
+      "title": "MerchForge",
+      "status": "Prototype",
+      "tags": [
+        "Conversational commerce",
+        "Structured outputs",
+        "Business constraints"
+      ],
+      "oneLineProblem": "Can a conversational interface guide users towards a valid customised merchandise product?",
+      "problem": "Natural-language shopping requests can be ambiguous, whereas product availability and customisation rules need reliable enforcement.",
+      "targetUser": "A shopper exploring custom merchandise through a guided conversation.",
+      "solution": "A conversational product discovery and design prototype that extracts intent and guides customers through constrained choices.",
+      "architecture": "LLM intent extraction and structured design generation combined with deterministic product constraints, conversational state and fallback behavior.",
+      "decisions": "Keep product availability and business rules in conventional software rather than relying on the language model to enforce them.",
+      "learning": "Explore agentic commerce, structured outputs, tool boundaries and the relationship between probabilistic interaction and deterministic validation.",
+      "findings": "The prototype illustrates a hybrid architecture. End-to-end completion rates, constraint violations and model cost have not been benchmarked.",
+      "nextSteps": "Create a representative task suite and measure valid completion, failure modes, latency and cost across models.",
+      "development": "AI-assisted learning prototype originally built during an application to Spread Group; not a production company system.",
+      "codeLink": "https://github.com/giuffridait/merch-builder-app"
+    },
+    {
       "id": "expenses-leave-calculator",
       "title": "Policy-Driven Maternity Leave Calculator",
       "status": "MVP",
-      "tags": ["Policy", "Calculator", "US States"],
+      "tags": [
+        "Policy",
+        "Calculator",
+        "US States"
+      ],
       "oneLineProblem": "State-by-state leave rules make income planning opaque and stressful.",
       "problem": "Parents planning maternity leave struggle to estimate time off and income impact because US state rules vary, benefits include caps and eligibility constraints, and existing calculators are either generic or too complex.",
       "targetUser": "Expecting parents in the US who want clear, deterministic estimates and a transparent explanation of what drives the gap.",
@@ -16,25 +84,14 @@
       "narrationId": "project-expenses-leave"
     },
     {
-      "id": "motherload-companion",
-      "title": "Mother Load Agent",
-      "status": "MVP",
-      "tags": ["Agentic", "Companion", "Safety"],
-      "oneLineProblem": "A quiet companion for the invisible load of early postpartum life.",
-      "problem": "The silent crisis of postpartum mental labor: in the first year postpartum, many mothers feel overwhelmed or not coping despite doing everything right. Existing tools optimize the baby or diagnose mental health, but do not help name the invisible emotional and cognitive load. A single prompt cannot safely deliver the empathy and guardrails required.",
-      "targetUser": "Mothers in the first postpartum year who want language and validation for what feels heavy, without judgment or medical framing.",
-      "solution": "A calm, journal-like companion that labels the emotional load using six grounded categories and returns a brief, validating response. The output avoids advice, avoids diagnosis, and focuses on making the user feel seen.",
-      "architecture": "Single-line agentic flow with three nodes: Safety Gatekeeper (binary high-risk scan with early exit), Taxonomy Classifier (maps input to one of six PRD categories), and Validation Writer (quiet, minimal, non-prescriptive response). Configuration lives in JSON brains (safety.json, classifier.json, writer.json) after prototyping in the Antigravity sidebar.",
-      "decisions": "Moved from AI as assistant to AI as companion; rejected single-prompt approaches due to task dilution; enforced strict guardrails (no advice, minimal word count, no diagnosis) to keep tone safe and soothing.",
-      "nextSteps": "Refine taxonomy grounding, expand scenario coverage, and validate the quiet-space UX with additional user sessions.",
-      "demoLink": "https://motherloadagent.vercel.app/",
-      "narrationId": "project-motherload"
-    },
-    {
       "id": "vibe-coded-portfolio",
       "title": "Vibe-Coded Portfolio Website",
       "status": "Live",
-      "tags": ["Portfolio", "Editorial", "Static"],
+      "tags": [
+        "Portfolio",
+        "Editorial",
+        "Static"
+      ],
       "oneLineProblem": "A quiet portfolio that makes outcomes easy to scan.",
       "problem": "Most personal sites bury the work under heavy visuals or vague language.",
       "targetUser": "Teams and collaborators who want a fast, clear overview of real work.",
