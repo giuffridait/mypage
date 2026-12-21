@@ -36,10 +36,9 @@
       "architecture": "Single-line agentic flow with three nodes: Safety Gatekeeper (binary high-risk scan with early exit), Taxonomy Classifier (maps input to one of six PRD categories), and Validation Writer (quiet, minimal, non-prescriptive response). Configuration lives in JSON brains (safety.json, classifier.json, writer.json) after prototyping in the Antigravity sidebar.",
       "decisions": "Separated safety, classification and response writing to make each stage inspectable. Constrained responses to short, non-prescriptive reflections; this is an architectural hypothesis, not a guarantee of safety.",
       "nextSteps": "Compare against a single-prompt baseline, build an independent scenario suite, and evaluate post-generation safety before considering wider use.",
-      "demoLink": "https://motherloadagent.vercel.app/",
       "narrationId": "project-motherload",
       "learning": "Explore whether separating safety screening, classification and response generation makes LLM behavior easier to inspect and evaluate.",
-      "findings": "The prototype implements a sequential workflow with an initial safety gate. Its safety and classification quality have not been established through systematic evaluation, and a single-prompt baseline has not been benchmarked. It is not a mental health or clinical service.",
+      "findings": "The prototype implements a sequential workflow with an initial safety gate. Its safety and classification quality have not been established through systematic evaluation, and a single-prompt baseline has not been benchmarked. It is not a mental health or clinical service. The hosted demo is currently unavailable.",
       "codeLink": "https://github.com/giuffridait/mother_load_agent",
       "development": "AI-assisted prototype for independent learning."
     },
