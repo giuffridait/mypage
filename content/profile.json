@@ -1,14 +1,13 @@
 {
   "name": "Laura Barbosa",
-  "headline": "Product-Minded Builder. Shaping the Next Generation of Software.",
+  "headline": "AI product leader exploring applied machine intelligence.",
   "outcomes": [
-    "Reduce busywork with clear, dependable workflows",
-    "Ship MVPs that feel considered, not rushed",
-    "Balance speed with maintainable architecture",
-    "Turn fuzzy problems into testable decisions"
+    "Leading cross-functional teams through complex technical problems",
+    "Turning research and early prototypes into product decisions",
+    "Exploring modern AI through hands-on, AI-assisted experiments"
   ],
   "ctaPrimary": {
-    "label": "View Projects",
+    "label": "Explore my work",
     "href": "/projects/"
   },
   "ctaSecondary": {
@@ -16,6 +15,10 @@
     "narrationId": "home-overview"
   },
   "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/giuffridait"
+    },
     {
       "label": "LinkedIn",
       "href": "https://www.linkedin.com/in/laura-barbosa-a33b9614/"
@@ -26,10 +29,9 @@
     }
   ],
   "enjoyBuilding": [
-    "Pricing calculators with transparent logic",
-    "Internal tools that quietly save time",
-    "Design systems that age gracefully",
-    "Small experiments with big learning value"
+    "Machine learning products that solve real problems",
+    "Experiments that turn technical uncertainty into evidence",
+    "Useful tools with clear, dependable workflows"
   ],
   "craftProcess": [
     "Name the real decision and its boundaries",
@@ -38,7 +40,9 @@
     "Ship, learn, and make the next pass kinder"
   ],
   "currentlyExploring": [
-    "AI and agentic workflows (with guardrails and taste)"
+    "Small language model personalisation, retrieval and evaluation",
+    "Agentic workflows, reliability and safety",
+    "Reinforcement learning and adaptive decision-making"
   ],
   "listeningTo": [
     "Shell Game"
@@ -47,5 +51,23 @@
     "Clarity over cleverness",
     "Respect for user attention",
     "Honest, human tradeoffs"
+  ],
+  "intro": "I work at the intersection of product strategy, machine learning and software — translating technical possibilities into useful, testable products.",
+  "experience": [
+    {
+      "title": "Spread Group",
+      "role": "Product · Pricing & Promotions",
+      "description": "Working on pricing and promotions platforms, commercial incentives and experimentation."
+    },
+    {
+      "title": "Avantgarde / xPAI",
+      "role": "Head of Product · Applied AI",
+      "description": "Led product development for AVAI One, working with engineering and data science teams on computer vision and applied AI products."
+    },
+    {
+      "title": "Spotcap",
+      "role": "Head of Product · Fintech",
+      "description": "Progressed from senior product management to leading product in a technology-driven lending business."
+    }
   ]
 }
