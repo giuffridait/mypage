@@ -264,3 +264,13 @@ main {
     flex-wrap: wrap;
   }
 }
+
+
+.page-intro, .exploring-list { color: var(--muted); line-height: 1.7; max-width: 740px; }
+.text-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.detail-section .role { font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.detail-section p { line-height: 1.65; }
+.card p { color: var(--muted); line-height: 1.5; margin: 0; }
+.nav { flex-wrap: wrap; justify-content: flex-end; gap: 14px; }
+.nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+@media (max-width: 720px) { .nav { justify-content: flex-start; } .hero { padding: 24px; } main { padding-top: 24px; } }

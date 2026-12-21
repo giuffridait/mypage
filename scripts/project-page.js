@@ -31,7 +31,11 @@ export async function renderProjectPage(projectId) {
     </div>
   `
     : "";
+  const optionalSection = (title, value) => value ? `<div class="detail-section"><h3>${title}</h3><p>${value}</p></div>` : "";
+  const codeSection = project.codeLink ? `<div class="detail-section"><h3>Source code</h3><a class="text-link" href="${project.codeLink}" target="_blank" rel="noreferrer">View on GitHub ↗</a></div>` : "";
   detail.innerHTML = `
+    ${optionalSection("Development context", project.development)}
+    ${optionalSection("What I wanted to learn", project.learning)}
     <div class="detail-section">
       <h3>Problem</h3>
       <p>${project.problem}</p>
@@ -52,10 +56,12 @@ export async function renderProjectPage(projectId) {
       <h3>Key decisions & tradeoffs</h3>
       <p>${project.decisions}</p>
     </div>
+    ${optionalSection("Findings and limitations", project.findings)}
     <div class="detail-section">
       <h3>Next steps</h3>
       <p>${project.nextSteps}</p>
     </div>
+    ${codeSection}
     ${demoSection}
   `;
 
