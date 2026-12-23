@@ -10,26 +10,26 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="lab-header shell">
 <a class="wordmark" href="/">Laura<span>.</span> Barbosa</a>
-<nav aria-label="Main navigation"><a href="#experiments">Experiments</a><a href="#atlas">Atlas</a><a href="#notebook">Notebook</a><a href="#work">Work</a></nav>
+<nav aria-label="Main navigation"><a href="#experiments">Experiments</a><a href="#playground">Playground</a><a href="#atlas">Atlas</a><a href="#notebook">Notebook</a><a href="#work">Work</a></nav>
 <a class="contact" href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch ↗</a>
 </header>
 <main id="main">
 <section class="masthead shell">
 <div class="intro">
-<p class="eyebrow"><span class="signal"></span> Independent product & AI lab</p>
-<h1>Curiosity is my<br><em>operating system.</em></h1>
+<p class="eyebrow"><span class="signal"></span> PRODUCT LEADER / CURIOUS TECHNOLOGIST</p>
+<h1>Curiosity is my<br><em>operating system.</em><span class="headline-mark" aria-hidden="true">✳</span></h1>
 <p class="lede">I work at the intersection of product strategy, machine learning and software — translating technical possibilities into useful, testable products.</p>
-<div class="actions"><a class="solid" href="#experiments">Explore the lab <span>↘</span></a><a class="under" href="#work">Professional experience ↗</a></div>
+<div class="actions"><a class="solid" href="#playground">Try an experiment <span>↘</span></a><a class="under" href="#work">Professional experience ↗</a></div>
 </div>
 <aside class="hero-art" aria-label="A visual model of the product experimentation process">
-<div class="art-top"><span>THE PRODUCT LAB</span><span>FIG. 01</span></div>
+<div class="art-top"><span>QUESTIONS → DECISIONS</span><span>↗</span></div>
 <div class="orbit"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="axis ax1"></div><div class="axis ax2"></div><span class="orbit-label ol1">QUESTION</span><span class="orbit-label ol2">PROTOTYPE</span><span class="orbit-label ol3">EVIDENCE</span><span class="orbit-label ol4">DECISION</span><div class="core"><span>PRODUCT</span><strong>×</strong><span>AI</span></div><i class="point p1"></i><i class="point p2"></i><i class="point p3"></i></div>
-<div class="art-bottom">From uncertainty to evidence <span>↺</span></div>
+<div class="art-bottom">Start with a question. Test the assumption. <span>↺</span></div>
 </aside>
 </section>
-<div class="ticker"><div class="shell"><span>PRODUCT LEADERSHIP</span><span>✳</span><span>APPLIED MACHINE INTELLIGENCE</span><span>✳</span><span>HANDS-ON EXPERIMENTATION</span></div></div>
+<div class="ticker"><div class="shell"><span>Product thinking</span><span>✳</span><span>Machine intelligence</span><span>✳</span><span>Learning by building</span></div></div>
 <section class="shell chapter" id="experiments">
-<div class="section-head"><div><p class="eyebrow">01 / Experiments</p><h2>Ideas in action.</h2></div><p>Three interactive models of decisions behind my AI-assisted learning projects. Each is a local simulation, not a live AI model.</p></div>
+<div class="section-head"><div><p class="eyebrow">Experiments</p><h2>Ideas in action.</h2></div><p>Three interactive models of decisions behind my AI-assisted learning projects. Each is a local simulation, not a live AI model.</p></div>
 <div class="experiments-grid">
 <article class="experiment featured">
 <div class="exp-text"><p class="kicker">PERSONALISATION / LANGUAGE MODELS</p><h3>MyVoice</h3><p>Can a model adapt to someone’s writing style without inventing facts?</p><a class="under" href="/projects/myvoice/">Read the case study ↗</a></div>
@@ -63,8 +63,22 @@
 </div>
 <a class="all-projects" href="/projects/">View all projects and original case studies <span>↗</span></a>
 </section>
+<section id="playground" class="playground-section"><div class="shell chapter">
+<div class="section-head"><div><p class="eyebrow">The playground</p><h2>Same words.<br><em>Different meaning?</em></h2></div><p>How does a search system decide what is relevant? Compare a lexical baseline against a deliberately simple concept-based model.</p></div>
+<div class="retrieval-lab">
+<div class="retrieval-controls">
+<p class="lab-label">Try a search</p>
+<label for="retrieval-query">Your query</label>
+<input id="retrieval-query" type="search" value="How can I find related text?" maxlength="160" autocomplete="off">
+<div class="query-examples" aria-label="Example searches"><button data-query="How can I find related text?">Related text</button><button data-query="How can I make personalised suggestions?">Personalisation</button><button data-query="How can I check if a product choice is valid?">Product rules</button></div>
+<fieldset class="method"><legend>Compare retrieval methods</legend><label><input type="radio" name="retrieval-method" value="lexical" checked> TF-IDF <small>Shared words, weighted by rarity</small></label><label><input type="radio" name="retrieval-method" value="concept"> Concept matching <small>Manually defined synonym groups</small></label></fieldset>
+<p id="retrieval-explanation" class="method-explanation"></p>
+</div>
+<div class="retrieval-results"><div class="retrieval-head"><span>Ranked notebook snippets</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol><p class="tiny">Synthetic snippets. Concept matching is not a trained embedding model. This experiment runs entirely in the browser.</p></div>
+</div>
+</div></section>
 <section id="atlas" class="atlas-section"><div class="shell chapter">
-<div class="section-head"><div><p class="eyebrow">02 / Knowledge atlas</p><h2>Everything connects.</h2></div><p>Select a topic to explore the connections between product decisions, technical work and ongoing research.</p></div>
+<div class="section-head"><div><p class="eyebrow">Knowledge atlas</p><h2>Everything connects.</h2></div><p>Select a topic to explore the connections between product decisions, technical work and ongoing research.</p></div>
 <div class="atlas-grid">
 <div class="atlas-map" aria-label="Interactive knowledge graph">
 <svg viewBox="0 0 600 400" aria-hidden="true" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width="1" opacity=".27"><path d="M300 200L300 45L95 140L115 320L485 320L505 140L300 45M300 200L95 140M300 200L115 320M300 200L485 320M300 200L505 140"/><ellipse cx="300" cy="200" rx="234" ry="152" stroke-dasharray="3 7"/></g></svg>
@@ -78,7 +92,7 @@
 <div class="atlas-detail" aria-live="polite"><p class="eyebrow">Selected connection</p><h3 id="atlas-title"></h3><p id="atlas-copy"></p><a class="under" id="atlas-link"></a><div class="atlas-foot">A living map of professional experience and areas of exploration, not a proficiency ranking.</div></div>
 </div></div></section>
 <section class="shell chapter" id="notebook">
-<div class="section-head"><div><p class="eyebrow">03 / Research notebook</p><h2>Notes from the field.</h2></div><p>Working questions, experiment plans and ideas worth revisiting. Not published research findings.</p></div>
+<div class="section-head"><div><p class="eyebrow">Research notebook</p><h2>Notes from the field.</h2></div><p>Working questions, experiment plans and ideas worth revisiting. Not published research findings.</p></div>
 <div class="note-list">
 <details><summary><span class="note-category">LANGUAGE MODELS</span><span>Fine-tuning vs. retrieval for personalisation</span><span class="plus">+</span></summary><div class="note-body"><p>Fine-tuning encodes patterns in parameters; retrieval supplies relevant examples at inference time. Compare base prompting, retrieval, QLoRA and their combination on held-out requests, measuring style preference, factual accuracy and editing effort.</p><a href="/notes/#personalisation">Full note ↗</a></div></details>
 <details><summary><span class="note-category">AGENTS</span><span>When does splitting LLM tasks help?</span><span class="plus">+</span></summary><div class="note-body"><p>Separate stages make responsibilities inspectable but add latency and error propagation. Compare a staged workflow with a single-prompt baseline on a fixed evaluation suite.</p><a href="/notes/#agents">Full note ↗</a></div></details>
@@ -87,11 +101,12 @@
 </div>
 </section>
 <section class="shell chapter" id="work">
-<div class="section-head"><div><p class="eyebrow">04 / Professional work</p><h2>Experience, applied.</h2></div><p>Leading cross-functional teams through complex technical problems and turning research into product decisions.</p></div>
+<div class="section-head"><div><p class="eyebrow">Professional work</p><h2>Experience, applied.</h2></div><p>Leading cross-functional teams through complex technical problems and turning research into product decisions.</p></div>
 <div id="experience" class="work-list"><p>Loading experience…</p></div>
 <div class="work-closing"><div><h3>What I'm exploring</h3><ul id="exploring"></ul></div><div><h3>How I work</h3><ul id="process"></ul></div></div>
 </section>
 </main>
 <footer class="shell lab-footer"><div><a class="wordmark" href="/">Laura<span>.</span> Barbosa</a><p>Product, AI and technical exploration.</p></div><div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a></div><a href="#main" class="under">Back to top ↑</a></footer>
 <script type="module" src="/scripts/lab.js"></script>
+<script type="module" src="/scripts/retrieval.js"></script>
 </body></html>

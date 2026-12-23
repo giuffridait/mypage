@@ -283,3 +283,8 @@ body:not(.lab) .card{border-radius:0;box-shadow:none;background:var(--surface)}
 body:not(.lab) .card:hover{transform:translateY(-2px);box-shadow:0 5px 0 #d9d9c8}
 body:not(.lab) .section-title{font-weight:400;font-size:clamp(32px,5vw,48px)}
 body:not(.lab) a:focus-visible{outline:3px solid #a7462b;outline-offset:4px}
+
+/* Bold editorial palette on the original project and notebook detail pages. */
+body:not(.lab){--bg:#fffaf0;--ink:#1b2451;--muted:#555568;--accent:#263dc2;--border:#ded7c9;--surface:#fffdf7}
+body:not(.lab) .section-title::after{background:#f36b40}
+body:not(.lab) .card:hover{box-shadow:4px 4px 0 #ffdc66}
