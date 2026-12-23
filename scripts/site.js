@@ -9,12 +9,12 @@ export async function loadJSON(path) {
 export function renderHeader(active) {
   const header = document.querySelector(".site-header");
   header.innerHTML = `
-    <div class="brand">Laura Barbosa</div>
+    <a class="brand" href="/">Laura Barbosa</a>
     <nav class="nav">
-      <a href="/" ${active === "home" ? "aria-current=page" : ""}>Home</a>
+      <a href="/" ${active === "home" ? "aria-current=page" : ""}>Lab</a>
       <a href="/projects/" ${active === "projects" ? "aria-current=page" : ""}>Projects</a>
       <a href="/notes/" ${active === "notes" ? "aria-current=page" : ""}>Notes</a>
-      <a href="/personal/" ${active === "personal" ? "aria-current=page" : ""}>Personal</a>
+      <a href="/#work">Experience</a>
       <a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/" target="_blank" rel="noreferrer">LinkedIn</a>
       <a href="https://github.com/giuffridait" target="_blank" rel="noreferrer">GitHub</a>
       <a href="mailto:lauragiuffridabarbosa@gmail.com">Email me</a>
