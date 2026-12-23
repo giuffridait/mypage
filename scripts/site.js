@@ -6,25 +6,33 @@ export async function loadJSON(path) {
   return response.json();
 }
 
+// Same four sections on every page. The homepage header in index.html mirrors this list.
+const sections = [
+  ["thoughts", "/thoughts/", "Thoughts"],
+  ["notes", "/notes/", "Notes"],
+  ["projects", "/#experiments", "Playground"],
+  ["work", "/#work", "Work"]
+];
+
 export function renderHeader(active) {
   const header = document.querySelector(".site-header");
+  header.className = "lab-header shell";
   header.innerHTML = `
-    <a class="brand" href="/">Laura Barbosa</a>
-    <nav class="nav">
-      <a href="/" ${active === "home" ? "aria-current=page" : ""}>Lab</a>
-      <a href="/projects/" ${active === "projects" ? "aria-current=page" : ""}>Projects</a>
-      <a href="/notes/" ${active === "notes" ? "aria-current=page" : ""}>Notes</a>
-      <a href="/#work">Experience</a>
-      <a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <a href="https://github.com/giuffridait" target="_blank" rel="noreferrer">GitHub</a>
-      <a href="mailto:lauragiuffridabarbosa@gmail.com">Email me</a>
+    <a class="wordmark" href="/">Laura<span>.</span> Barbosa</a>
+    <nav aria-label="Main navigation">
+      ${sections.map(([id, href, label]) => `<a href="${href}" ${active === id ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
     </nav>
+    <a class="contact" href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch ↗</a>
   `;
 }
 
 export function renderFooter() {
   const footer = document.querySelector(".footer");
-  footer.textContent = "Laura Barbosa · Product, AI and technical exploration";
+  footer.className = "shell lab-footer";
+  footer.innerHTML = `
+    <div><a class="wordmark" href="/">Laura<span>.</span> Barbosa</a><p>Product, AI and technical exploration.</p></div>
+    <div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a><a href="https://x.com/laurbarbos">X ↗</a></div>
+  `;
 }
 
 export function createTagList(tags) {

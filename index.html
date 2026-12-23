@@ -10,7 +10,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="lab-header shell">
 <a class="wordmark" href="/">Laura<span>.</span> Barbosa</a>
-<nav aria-label="Main navigation"><a href="#experiments">Experiments</a><a href="#playground">Playground</a><a href="#atlas">Atlas</a><a href="#notebook">Notebook</a><a href="#work">Work</a></nav>
+<nav aria-label="Main navigation"><a href="/thoughts/">Thoughts</a><a href="/notes/">Notes</a><a href="#experiments">Playground</a><a href="#work">Work</a></nav>
 <a class="contact" href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch ↗</a>
 </header>
 <main id="main">
@@ -28,37 +28,44 @@
 </aside>
 </section>
 <div class="ticker"><div class="shell"><span>Product thinking</span><span>✳</span><span>Machine intelligence</span><span>✳</span><span>Learning by building</span></div></div>
+<section class="shell chapter" id="thoughts">
+<div class="section-head"><div><p class="eyebrow">Wondering Thoughts</p><h2>Things I keep<br>wondering about.</h2></div><p>Not every thought here is original, but each began with something that made me wonder.</p></div>
+<a class="essay-feature" href="/thoughts/building-with-ai/">
+<span class="kicker">Draft essay</span>
+<h3>Building with AI Is Easy.<br>Building AI for the Real World Is Hard.</h3>
+<p>We can't get away from physics.</p>
+<span class="under">Read the essay ↗</span>
+</a>
+</section>
 <section class="shell chapter" id="experiments">
-<div class="section-head"><div><p class="eyebrow">Experiments</p><h2>Ideas in action.</h2></div><p>Three interactive models of decisions behind my AI-assisted learning projects. Each is a local simulation, not a live AI model.</p></div>
+<div class="section-head"><div><p class="eyebrow">Experiments</p><h2>Ideas in action.</h2></div><p>Three small simulations of the decisions behind my learning projects, using made-up examples.</p></div>
 <div class="experiments-grid">
 <article class="experiment featured">
 <div class="exp-text"><p class="kicker">PERSONALISATION / LANGUAGE MODELS</p><h3>MyVoice</h3><p>Can a model adapt to someone’s writing style without inventing facts?</p><a class="under" href="/projects/myvoice/">Read the case study ↗</a></div>
 <div class="demo voice">
-<div class="demo-head"><span>Style transfer sandbox</span><span>Sample data only</span></div>
+<div class="demo-head"><span>Style transfer sandbox</span></div>
 <label for="voice-prompt">Choose a drafting task</label>
 <select id="voice-prompt"><option value="update">Request a project update</option><option value="meeting">Ask to move a meeting</option><option value="feedback">Request feedback</option></select>
 <div class="options" aria-label="Writing mode"><button type="button" data-tone="plain" aria-pressed="true">Base prompt</button><button type="button" data-tone="adapted" aria-pressed="false">Style-adapted</button></div>
-<div class="demo-output" aria-live="polite"><span class="micro">ILLUSTRATIVE OUTPUT</span><p id="voice-output"></p></div>
-<p class="tiny">Compare fixed, synthetic examples. No personal correspondence, model weights or live inference.</p>
+<div class="demo-output" aria-live="polite"><span class="micro">EXAMPLE OUTPUT</span><p id="voice-output"></p></div>
 </div>
 </article>
 <article class="experiment">
 <div class="exp-text"><p class="kicker">COMMERCE / CONSTRAINTS</p><h3>MerchForge</h3><p>Where should an AI-driven shopping experience hand control back to deterministic code?</p><a class="under" href="/projects/merchforge/">Read the case study ↗</a></div>
 <div class="demo commerce">
-<div class="demo-head"><span>Constraint playground</span><span>Fictional catalog</span></div>
+<div class="demo-head"><span>Constraint playground</span></div>
 <div class="form-grid"><label>Product<select id="product"><option>T-shirt</option><option>Mug</option><option>Tote bag</option></select></label><label>Technique<select id="technique"><option>Print</option><option>Embroidery</option></select></label></div>
 <div class="flowline"><span>Intent</span><span>→</span><span>Rules</span><span>→</span><span id="validation-step">Result</span></div>
 <div class="demo-output validation" aria-live="polite"><strong id="merch-result"></strong><p id="merch-detail"></p></div>
-<p class="tiny">Rules run in your browser. Catalog and compatibility are invented for illustration.</p>
 </div></article>
 <article class="experiment">
 <div class="exp-text"><p class="kicker">AGENTS / RELIABILITY</p><h3>Mother Load Agent</h3><p>Can separating responsibilities make a sensitive conversational workflow easier to inspect?</p><a class="under" href="/projects/motherload-companion/">Read the case study ↗</a></div>
 <div class="demo routing">
-<div class="demo-head"><span>Workflow inspector</span><span>Architecture only</span></div>
-<label for="scenario">Select a synthetic routing test</label><select id="scenario"><option value="normal">Routine input</option><option value="blocked">Flagged input</option></select>
+<div class="demo-head"><span>Workflow inspector</span></div>
+<label for="scenario">Select a test case</label><select id="scenario"><option value="normal">Routine input</option><option value="blocked">Flagged input</option></select>
 <div class="route" id="route"><div data-stage="gate">Safety gate</div><div data-stage="classify">Classify</div><div data-stage="write">Reflect</div></div>
 <div class="demo-output" aria-live="polite"><strong id="route-result"></strong><p id="route-detail"></p></div>
-<p class="tiny">Predefined test cases, not a safety assessment or clinical tool.</p>
+<p class="tiny">Not a clinical tool.</p>
 </div></article>
 </div>
 <a class="all-projects" href="/projects/">View all projects and original case studies <span>↗</span></a>
@@ -69,12 +76,12 @@
 <div class="retrieval-controls">
 <p class="lab-label">Try a search</p>
 <label for="retrieval-query">Your query</label>
-<input id="retrieval-query" type="search" value="How can I find related text?" maxlength="160" autocomplete="off">
-<div class="query-examples" aria-label="Example searches"><button data-query="How can I find related text?">Related text</button><button data-query="How can I make personalised suggestions?">Personalisation</button><button data-query="How can I check if a product choice is valid?">Product rules</button></div>
+<input id="retrieval-query" type="search" value="How do I validate a design with software rules?" maxlength="160" autocomplete="off">
+<div class="query-examples" aria-label="Example searches"><button data-query="How do I validate a design with software rules?">Same words</button><button data-query="How can I check if a product choice is valid?">Same idea, different words</button><button data-query="How can I find related text?">Another one</button></div>
 <fieldset class="method"><legend>Compare retrieval methods</legend><label><input type="radio" name="retrieval-method" value="lexical" checked> TF-IDF <small>Shared words, weighted by rarity</small></label><label><input type="radio" name="retrieval-method" value="concept"> Concept matching <small>Manually defined synonym groups</small></label></fieldset>
 <p id="retrieval-explanation" class="method-explanation"></p>
 </div>
-<div class="retrieval-results"><div class="retrieval-head"><span>Ranked notebook snippets</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol><p class="tiny">Synthetic snippets. Concept matching is not a trained embedding model. This experiment runs entirely in the browser.</p></div>
+<div class="retrieval-results"><div class="retrieval-head"><span>Ranked notebook snippets</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol></div>
 </div>
 </div></section>
 <section id="atlas" class="atlas-section"><div class="shell chapter">
@@ -89,10 +96,10 @@
 <button class="node n4" data-topic="agents" aria-pressed="false">Agent workflows</button>
 <button class="node n5" data-topic="decision" aria-pressed="false">Decision systems</button>
 </div>
-<div class="atlas-detail" aria-live="polite"><p class="eyebrow">Selected connection</p><h3 id="atlas-title"></h3><p id="atlas-copy"></p><a class="under" id="atlas-link"></a><div class="atlas-foot">A living map of professional experience and areas of exploration, not a proficiency ranking.</div></div>
+<div class="atlas-detail" aria-live="polite"><p class="eyebrow">Selected connection</p><h3 id="atlas-title"></h3><p id="atlas-copy"></p><a class="under" id="atlas-link"></a></div>
 </div></div></section>
 <section class="shell chapter" id="notebook">
-<div class="section-head"><div><p class="eyebrow">Research notebook</p><h2>Notes from the field.</h2></div><p>Working questions, experiment plans and ideas worth revisiting. Not published research findings.</p></div>
+<div class="section-head"><div><p class="eyebrow">Research notebook</p><h2>Notes from the field.</h2></div><p>Working questions, experiment plans and ideas worth revisiting.</p></div>
 <div class="note-list">
 <details><summary><span class="note-category">LANGUAGE MODELS</span><span>Fine-tuning vs. retrieval for personalisation</span><span class="plus">+</span></summary><div class="note-body"><p>Fine-tuning encodes patterns in parameters; retrieval supplies relevant examples at inference time. Compare base prompting, retrieval, QLoRA and their combination on held-out requests, measuring style preference, factual accuracy and editing effort.</p><a href="/notes/#personalisation">Full note ↗</a></div></details>
 <details><summary><span class="note-category">AGENTS</span><span>When does splitting LLM tasks help?</span><span class="plus">+</span></summary><div class="note-body"><p>Separate stages make responsibilities inspectable but add latency and error propagation. Compare a staged workflow with a single-prompt baseline on a fixed evaluation suite.</p><a href="/notes/#agents">Full note ↗</a></div></details>

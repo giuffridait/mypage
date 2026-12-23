@@ -33,7 +33,7 @@ function renderRoute(){
   el.textContent=gate?(blocked?"Gate · stop":"Gate · pass"):el.dataset.stage==="classify"?(blocked?"Classify · skipped":"Classify · run"):(blocked?"Reflect · skipped":"Reflect · run");
  });
  $("route-result").textContent=blocked?"Early exit":"Workflow continues";
- $("route-detail").textContent=blocked?"The simulated gate stops downstream stages. Real classifiers and post-generation checks would require independent evaluation.":"The simulated gate passes; classification and reflection stages can proceed.";
+ $("route-detail").textContent=blocked?"The simulated gate stops downstream stages.":"The simulated gate passes; classification and reflection stages can proceed.";
 }
 $("scenario").addEventListener("change",renderRoute);renderRoute();
 

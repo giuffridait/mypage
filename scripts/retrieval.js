@@ -46,6 +46,9 @@ if(typeof document!=="undefined"){
   const mode=document.querySelector('input[name="retrieval-method"]:checked').value;
   document.getElementById("retrieval-explanation").textContent=mode==="lexical"?"TF-IDF gives rarer terms more weight; a query without shared words may miss relevant material.":"This toy model maps known synonyms to shared features before calculating similarity. It demonstrates the intuition, not learned semantic embeddings.";
   const ranking=rank(input.value,mode);
+  if(input.value.trim()&&ranking[0].score===0){
+   document.getElementById("retrieval-explanation").textContent=mode==="lexical"?"No shared words, so TF-IDF finds nothing, even if a snippet means the same thing. Now try concept matching.":"None of these words belong to a synonym group this toy model knows.";
+  }
   if(!input.value.trim()){results.replaceChildren();const li=document.createElement("li");li.textContent="Enter a query to compare the snippets.";li.className="rank-item";results.append(li);return}
   results.replaceChildren(...ranking.map(item=>{
    const li=document.createElement("li");li.className="rank-item";
