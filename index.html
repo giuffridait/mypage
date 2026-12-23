@@ -10,7 +10,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="lab-header shell">
 <a class="wordmark" href="/">Laura<span>.</span> Barbosa</a>
-<nav aria-label="Main navigation"><a href="/thoughts/">Thoughts</a><a href="/notes/">Notes</a><a href="#experiments">Playground</a><a href="#work">Work</a></nav>
+<nav aria-label="Main navigation"><a href="/thoughts/">Wondering Thoughts</a><a href="/notes/">Technical Reflections</a><a href="#experiments">Playground</a><a href="#work">Work</a></nav>
 <a class="contact" href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch ↗</a>
 </header>
 <main id="main">
@@ -36,6 +36,18 @@
 <p>We can't get away from physics.</p>
 <span class="under">Read the essay ↗</span>
 </a>
+</section>
+<section class="shell chapter" id="notebook">
+<div class="section-head"><div><p class="eyebrow">Technical Reflections</p><h2>Beyond the obvious.</h2></div><p>Revisiting technical concepts, exploring the distinctions that matter, and connecting them to decisions in applied AI.</p></div>
+<div class="note-list">
+<details><summary><span class="note-category">MODEL ADAPTATION</span><span>From immense models to small, specialised ones</span><span class="plus">+</span></summary><div class="note-body"><p>Can a smaller model be adapted to do one particular job well? MyVoice is a starting point for exploring the trade-offs between focus, capability, local inference and reliability.</p><a href="/notes/#small-models">Working reflection ↗</a></div></details>
+<details><summary><span class="note-category">RETRIEVAL</span><span>Does TF-IDF still have a place in the age of embeddings?</span><span class="plus">+</span></summary><div class="note-body"><p>Lexical relevance and semantic similarity solve overlapping but different problems. When is a simple, interpretable baseline a better fit than a learned representation?</p><a href="/notes/#retrieval">Working reflection ↗</a></div></details>
+<details><summary><span class="note-category">LANGUAGE MODELS</span><span>Fine-tuning vs. retrieval for personalisation</span><span class="plus">+</span></summary><div class="note-body"><p>Fine-tuning encodes patterns in parameters; retrieval supplies relevant examples at inference time. Compare base prompting, retrieval, QLoRA and their combination on held-out requests, measuring style preference, factual accuracy and editing effort.</p><a href="/notes/#personalisation">Full note ↗</a></div></details>
+<details><summary><span class="note-category">AGENTS</span><span>When does splitting LLM tasks help?</span><span class="plus">+</span></summary><div class="note-body"><p>Separate stages make responsibilities inspectable but add latency and error propagation. Compare a staged workflow with a single-prompt baseline on a fixed evaluation suite.</p><a href="/notes/#agents">Full note ↗</a></div></details>
+<details><summary><span class="note-category">COMMERCE</span><span>Deterministic constraints in conversational commerce</span><span class="plus">+</span></summary><div class="note-body"><p>Let the model interpret ambiguous intent; let conventional software enforce availability and compatibility. Test completion, rule violations, latency and cost.</p><a href="/notes/#constraints">Full note ↗</a></div></details>
+<details><summary><span class="note-category">EXPLORATION</span><span>Reinforcement learning and adaptive decisions</span><span class="plus">+</span></summary><div class="note-body"><p>An open learning question: when does a decision system benefit from learning a policy over time rather than optimizing an immediate metric? Explore reward design, delayed outcomes and evaluation before considering a real-world experiment.</p><a href="/notes/#reinforcement">Full note ↗</a></div></details>
+</div>
+<a class="all-projects" href="/notes/">Explore the technical reflections <span>↗</span></a>
 </section>
 <section class="shell chapter" id="experiments">
 <div class="section-head"><div><p class="eyebrow">Experiments</p><h2>Ideas in action.</h2></div><p>Three small simulations of the decisions behind my learning projects, using made-up examples.</p></div>
@@ -81,7 +93,7 @@
 <fieldset class="method"><legend>Compare retrieval methods</legend><label><input type="radio" name="retrieval-method" value="lexical" checked> TF-IDF <small>Shared words, weighted by rarity</small></label><label><input type="radio" name="retrieval-method" value="concept"> Concept matching <small>Manually defined synonym groups</small></label></fieldset>
 <p id="retrieval-explanation" class="method-explanation"></p>
 </div>
-<div class="retrieval-results"><div class="retrieval-head"><span>Ranked notebook snippets</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol></div>
+<div class="retrieval-results"><div class="retrieval-head"><span>Ranked sample passages</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol></div>
 </div>
 </div></section>
 <section id="atlas" class="atlas-section"><div class="shell chapter">
@@ -98,15 +110,6 @@
 </div>
 <div class="atlas-detail" aria-live="polite"><p class="eyebrow">Selected connection</p><h3 id="atlas-title"></h3><p id="atlas-copy"></p><a class="under" id="atlas-link"></a></div>
 </div></div></section>
-<section class="shell chapter" id="notebook">
-<div class="section-head"><div><p class="eyebrow">Research notebook</p><h2>Notes from the field.</h2></div><p>Working questions, experiment plans and ideas worth revisiting.</p></div>
-<div class="note-list">
-<details><summary><span class="note-category">LANGUAGE MODELS</span><span>Fine-tuning vs. retrieval for personalisation</span><span class="plus">+</span></summary><div class="note-body"><p>Fine-tuning encodes patterns in parameters; retrieval supplies relevant examples at inference time. Compare base prompting, retrieval, QLoRA and their combination on held-out requests, measuring style preference, factual accuracy and editing effort.</p><a href="/notes/#personalisation">Full note ↗</a></div></details>
-<details><summary><span class="note-category">AGENTS</span><span>When does splitting LLM tasks help?</span><span class="plus">+</span></summary><div class="note-body"><p>Separate stages make responsibilities inspectable but add latency and error propagation. Compare a staged workflow with a single-prompt baseline on a fixed evaluation suite.</p><a href="/notes/#agents">Full note ↗</a></div></details>
-<details><summary><span class="note-category">COMMERCE</span><span>Deterministic constraints in conversational commerce</span><span class="plus">+</span></summary><div class="note-body"><p>Let the model interpret ambiguous intent; let conventional software enforce availability and compatibility. Test completion, rule violations, latency and cost.</p><a href="/notes/#constraints">Full note ↗</a></div></details>
-<details><summary><span class="note-category">EXPLORATION</span><span>Reinforcement learning and adaptive decisions</span><span class="plus">+</span></summary><div class="note-body"><p>An open learning question: when does a decision system benefit from learning a policy over time rather than optimizing an immediate metric? Explore reward design, delayed outcomes and evaluation before considering a real-world experiment.</p><a href="/notes/">Research notebook ↗</a></div></details>
-</div>
-</section>
 <section class="shell chapter" id="work">
 <div class="section-head"><div><p class="eyebrow">Professional work</p><h2>Experience, applied.</h2></div><p>Leading cross-functional teams through complex technical problems and turning research into product decisions.</p></div>
 <div id="experience" class="work-list"><p>Loading experience…</p></div>

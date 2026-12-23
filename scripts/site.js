@@ -8,8 +8,8 @@ export async function loadJSON(path) {
 
 // Same four sections on every page. The homepage header in index.html mirrors this list.
 const sections = [
-  ["thoughts", "/thoughts/", "Thoughts"],
-  ["notes", "/notes/", "Notes"],
+  ["thoughts", "/thoughts/", "Wondering Thoughts"],
+  ["notes", "/notes/", "Technical Reflections"],
   ["projects", "/#experiments", "Playground"],
   ["work", "/#work", "Work"]
 ];
