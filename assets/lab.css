@@ -95,5 +95,10 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}
 .experiment.featured,.experiment:nth-child(2),.experiment:nth-child(3){border-top:3px solid var(--cobalt)}
 @media(max-width:620px){.essay-feature{padding:24px}.masthead{min-height:0}}
 
+/* Questions listed as plain links. */
+.note-row{display:grid;grid-template-columns:170px 1fr 24px;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);font:24px/1.25 "DM Serif Display",Georgia,serif}.note-row:hover{color:var(--cobalt)}.note-row .plus{font-size:16px}
+.reflection h2{margin-bottom:0}.reflection-links{margin-top:14px}
+@media(max-width:620px){.note-row{grid-template-columns:1fr 24px;gap:6px 9px;font-size:21px}}
+
 /* THE PALETTE: every colour on the site is set here. */
 :root{--paper:#fdf4f4;--surface:#fffafa;--green-dark:#3a0f2b;--green:#3a0f2b;--muted:#6d4a5f;--cobalt:#7a1f4f;--accent-dark:#5c153a;--orange:#f2603f;--rust:#7a1f4f;--lime:#ffc9c2;--tint:#f9e1e3;--tint-line:#e6bcc4;--line:#ecd3d6;--on-accent:#ffe9e6}
