@@ -37,19 +37,6 @@ function renderRoute(){
 }
 $("scenario").addEventListener("change",renderRoute);renderRoute();
 
-const topics={
- strategy:{title:"Product strategy",copy:"Define the real decision, make the constraints visible, and work with engineering and data science to turn uncertainty into testable outcomes.",link:"#work",label:"Professional experience"},
- vision:{title:"Computer vision",copy:"Applied AI product development at Avantgarde / xPAI: translating computer vision and data science into practical product decisions alongside technical teams.",link:"#work",label:"Applied AI experience"},
- systems:{title:"LLM systems",copy:"MyVoice explores data preparation, QLoRA adaptation, local inference and a proposed comparison with retrieval-based personalisation.",link:"/projects/myvoice/",label:"Explore MyVoice"},
- agents:{title:"Agent workflows",copy:"Mother Load Agent and MerchForge explore separable responsibilities, structured outputs and the boundaries between probabilistic models and deterministic software.",link:"#experiments",label:"Explore the experiments"},
- decision:{title:"Decision systems",copy:"Commercial incentives, pricing and promotions intersect with experimentation. Reinforcement learning and adaptive decision-making are ongoing areas of exploration.",link:"#notebook",label:"Read the technical reflections"}
-};
-function renderTopic(key){
- const item=topics[key]; $("atlas-title").textContent=item.title; $("atlas-copy").textContent=item.copy; $("atlas-link").href=item.link; $("atlas-link").textContent=item.label+" ↗";
- document.querySelectorAll("[data-topic]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.topic===key)));
-}
-document.querySelectorAll("[data-topic]").forEach(b=>b.addEventListener("click",()=>renderTopic(b.dataset.topic)));renderTopic("strategy");
-
 const element=(tag,text,className)=>{const e=document.createElement(tag);e.textContent=text;if(className)e.className=className;return e};
 try{
  const profile=await loadJSON("/content/profile.json");
