@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground | Laura Barbosa</title>
+<meta name="description" content="Interactive experiments in personalisation, commerce, agents and search.">
+<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/lab.css">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="lab">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"></header>
+<main id="main">
+<section class="shell chapter" id="experiments">
+<div class="section-head"><div><p class="eyebrow">Experiments</p><h1 class="page-title">Ideas in action.</h1></div><p>Three small simulations of the decisions behind my learning projects, using made-up examples.</p></div>
+<div class="experiments-grid">
+<article class="experiment featured">
+<div class="exp-text"><p class="kicker">PERSONALISATION / LANGUAGE MODELS</p><h3>MyVoice</h3><p>Can a model adapt to someone’s writing style without inventing facts?</p><a class="under" href="/projects/myvoice/">Read the case study ↗</a></div>
+<div class="demo voice">
+<div class="demo-head"><span>Style transfer sandbox</span></div>
+<label for="voice-prompt">Choose a drafting task</label>
+<select id="voice-prompt"><option value="update">Request a project update</option><option value="meeting">Ask to move a meeting</option><option value="feedback">Request feedback</option></select>
+<div class="options" aria-label="Writing mode"><button type="button" data-tone="plain" aria-pressed="true">Base prompt</button><button type="button" data-tone="adapted" aria-pressed="false">Style-adapted</button></div>
+<div class="demo-output" aria-live="polite"><span class="micro">EXAMPLE OUTPUT</span><p id="voice-output"></p></div>
+</div>
+</article>
+<article class="experiment">
+<div class="exp-text"><p class="kicker">COMMERCE / CONSTRAINTS</p><h3>MerchForge</h3><p>Where should an AI-driven shopping experience hand control back to deterministic code?</p><a class="under" href="/projects/merchforge/">Read the case study ↗</a></div>
+<div class="demo commerce">
+<div class="demo-head"><span>Constraint playground</span></div>
+<div class="form-grid"><label>Product<select id="product"><option>T-shirt</option><option>Mug</option><option>Tote bag</option></select></label><label>Technique<select id="technique"><option>Print</option><option>Embroidery</option></select></label></div>
+<div class="flowline"><span>Intent</span><span>→</span><span>Rules</span><span>→</span><span id="validation-step">Result</span></div>
+<div class="demo-output validation" aria-live="polite"><strong id="merch-result"></strong><p id="merch-detail"></p></div>
+</div></article>
+<article class="experiment">
+<div class="exp-text"><p class="kicker">AGENTS / RELIABILITY</p><h3>Mother Load Agent</h3><p>Can separating responsibilities make a sensitive conversational workflow easier to inspect?</p><a class="under" href="/projects/motherload-companion/">Read the case study ↗</a></div>
+<div class="demo routing">
+<div class="demo-head"><span>Workflow inspector</span></div>
+<label for="scenario">Select a test case</label><select id="scenario"><option value="normal">Routine input</option><option value="blocked">Flagged input</option></select>
+<div class="route" id="route"><div data-stage="gate">Safety gate</div><div data-stage="classify">Classify</div><div data-stage="write">Reflect</div></div>
+<div class="demo-output" aria-live="polite"><strong id="route-result"></strong><p id="route-detail"></p></div>
+<p class="tiny">Not a clinical tool.</p>
+</div></article>
+</div>
+<a class="all-projects" href="/projects/">View all projects and original case studies <span>↗</span></a>
+</section>
+<section id="playground" class="playground-section"><div class="shell chapter">
+<div class="section-head"><div><p class="eyebrow">The playground</p><h2>Same words.<br><em>Different meaning?</em></h2></div><p>How does a search system decide what is relevant? Compare a lexical baseline against a deliberately simple concept-based model.</p></div>
+<div class="retrieval-lab">
+<div class="retrieval-controls">
+<p class="lab-label">Try a search</p>
+<label for="retrieval-query">Your query</label>
+<input id="retrieval-query" type="search" value="How do I validate a design with software rules?" maxlength="160" autocomplete="off">
+<div class="query-examples" aria-label="Example searches"><button data-query="How do I validate a design with software rules?">Same words</button><button data-query="How can I check if a product choice is valid?">Same idea, different words</button><button data-query="How can I find related text?">Another one</button></div>
+<fieldset class="method"><legend>Compare retrieval methods</legend><label><input type="radio" name="retrieval-method" value="lexical" checked> TF-IDF <small>Shared words, weighted by rarity</small></label><label><input type="radio" name="retrieval-method" value="concept"> Concept matching <small>Manually defined synonym groups</small></label></fieldset>
+<p id="retrieval-explanation" class="method-explanation"></p>
+</div>
+<div class="retrieval-results"><div class="retrieval-head"><span>Ranked sample passages</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol></div>
+</div>
+</div></section>
+</main>
+<footer class="footer"></footer>
+<script type="module">import {renderHeader,renderFooter} from "/scripts/site.js"; renderHeader("projects");renderFooter();</script>
+<script type="module" src="/scripts/lab.js"></script>
+<script type="module" src="/scripts/retrieval.js"></script>
+</body></html>

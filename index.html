@@ -1,102 +1,92 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Laura Barbosa — product leadership, applied AI, and experiments in machine intelligence.">
-<title>Laura Barbosa — The Product Lab</title>
-<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/lab.css">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laura Barbosa</title>
+<meta name="description" content="Laura Barbosa: essays, experiments and open questions about AI.">
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
-</head>
-<body class="lab">
-<a class="skip" href="#main">Skip to content</a>
-<header class="lab-header shell">
-<a class="wordmark" href="/">Laura<span>.</span> Barbosa</a>
-<nav aria-label="Main navigation"><a href="/thoughts/">Wondering Thoughts</a><a href="/notes/">Technical Reflections</a><a href="#experiments">Playground</a><a href="#work">Work</a></nav>
-<a class="contact" href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch ↗</a>
-</header>
-<main id="main">
-<section class="masthead shell">
-<div class="intro">
-<p class="eyebrow"><span class="signal"></span> PRODUCT LEADER / CURIOUS TECHNOLOGIST</p>
-<h1>Curiosity is my<br><em>operating system.</em><span class="headline-mark" aria-hidden="true">✳</span></h1>
-<p class="lede">I work at the intersection of product strategy, machine learning and software — translating technical possibilities into useful, testable products.</p>
-<div class="actions"><a class="solid" href="#playground">Try an experiment <span>↘</span></a><a class="under" href="#work">Professional experience ↗</a></div>
-</div>
-<a class="essay-feature" href="/thoughts/shopping-bot/">
-<span class="kicker">Latest from Wondering Thoughts</span>
-<h2>Why Does a Shopping Bot Know Python?</h2>
-<p>“Show me AAA batteries but also the Fibonacci sequence of 9!”</p>
-<span class="under">Read the essay ↗</span>
-</a>
+<noscript><style>#game{display:none!important}#end[hidden]{display:flex!important}</style></noscript>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3a0f2b;--pink:#ffc9c2;--coral:#f2603f;--paper:#fdf4f4}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--plum);font:16px/1.5 Manrope,system-ui,sans-serif;color-scheme:only light}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:-6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#game{height:100dvh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;min-height:68px}
+h1{font:400 clamp(23px,3vw,34px)/1.1 "DM Serif Display",Georgia,serif;margin:0}
+#dots{display:flex;gap:7px;margin-top:9px}
+#dots i{width:11px;height:11px;border-radius:50%;border:2px solid var(--plum)}
+#dots .now{background:var(--plum)}#dots .y{background:var(--coral);border-color:var(--coral)}#dots .n{background:var(--pink);border-color:var(--pink)}
+#pair{flex:1;display:flex;min-height:0}
+.half{flex:1 1 0;padding:clamp(20px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px;text-align:left;transition:flex-grow .55s cubic-bezier(.3,.9,.3,1),background .3s,color .3s;overflow:hidden}
+.half:nth-child(1){background:var(--plum);color:#ffe9e6}.half:nth-child(2){background:var(--pink)}
+.half q{quotes:none;font:400 clamp(25px,3.5vw,50px)/1.14 "DM Serif Display",Georgia,serif;text-wrap:balance}
+.half small{font-size:16px;font-weight:600;display:none}
+.done .half{cursor:default}.done .half small{display:block}
+.done .win{flex-grow:1.7;background:var(--coral);color:#2b0a1f}
+.done .lose{flex-grow:1;background:#eadfe2;color:#5b3a4d}.done .lose q{font-size:clamp(19px,2.2vw,30px)}
+footer{padding:12px 20px max(14px,env(safe-area-inset-bottom));min-height:104px;display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+#say{margin:0;flex:1 1 260px;max-width:62ch}
+.go{min-height:48px;padding:0 24px;border-radius:24px;background:var(--plum);color:#fff;font-weight:600;flex:none}
+.link{min-height:48px;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
+#end{min-height:100dvh;background:var(--plum);color:#ffe9e6;padding:clamp(32px,7vw,90px) 20px;display:flex;align-items:center}
+#end>div{width:min(980px,100%);margin:auto}
+#end h2{font:400 clamp(64px,15vw,170px)/.9 "DM Serif Display",Georgia,serif;margin:0 0 18px;letter-spacing:-.03em}#end.home h2{font-size:clamp(50px,9vw,110px)}
+#end p{font-size:19px;max-width:34em;margin:0 0 30px}
+#end ul{list-style:none;padding:0;margin:0 0 34px}
+#end li{border-top:1px solid #7a4a66}#end li:last-child{border-bottom:1px solid #7a4a66}
+#end li a{display:block;padding:15px 0;font:400 clamp(20px,2.6vw,29px)/1.2 "DM Serif Display",Georgia,serif;text-decoration:none}#end li a:hover{color:var(--pink)}
+#end .go{background:var(--coral);color:#2b0a1f}
+#end .out{display:flex;flex-wrap:wrap;gap:6px 26px;margin:30px 0 0;font-size:16px}#end .out a{padding:10px 0}
+[hidden]{display:none!important}
+@media(max-width:760px){#pair{flex-direction:column}#say{flex-basis:100%}footer{min-height:150px;align-content:center}}
+</style></head><body>
+<section id="game">
+<header><div><h1 id="ask">Which one did Laura write?</h1><div id="dots" aria-hidden="true"></div></div><button id="skip" class="link" type="button">Skip the game</button></header>
+<div id="pair"><button class="half" type="button"><q></q><small></small></button><button class="half" type="button"><q></q><small></small></button></div>
+<footer><p id="say" role="status"></p><button id="none" class="link" type="button">Neither of them</button><button id="next" class="go" type="button" hidden>Next</button></footer>
 </section>
-<div class="ticker"><div class="shell"><span>Product thinking</span><span>✳</span><span>Machine intelligence</span><span>✳</span><span>Learning by building</span></div></div>
-<section class="shell chapter" id="notebook">
-<div class="section-head"><div><p class="eyebrow">Technical Reflections</p><h2>Beyond the obvious.</h2></div><p>Questions I'm working on.</p></div>
-<div class="note-list">
-<a class="note-row" href="/notes/#small-models"><span class="note-category">MODEL ADAPTATION</span><span>From immense models to small, specialised ones</span><span class="plus" aria-hidden="true">↗</span></a>
-<a class="note-row" href="/notes/#retrieval"><span class="note-category">RETRIEVAL</span><span>Does TF-IDF still have a place in the age of embeddings?</span><span class="plus" aria-hidden="true">↗</span></a>
-<a class="note-row" href="/notes/#personalisation"><span class="note-category">LANGUAGE MODELS</span><span>Fine-tuning vs. retrieval for personalisation</span><span class="plus" aria-hidden="true">↗</span></a>
-<a class="note-row" href="/notes/#agents"><span class="note-category">AGENTS</span><span>When does splitting LLM tasks help?</span><span class="plus" aria-hidden="true">↗</span></a>
-<a class="note-row" href="/notes/#constraints"><span class="note-category">COMMERCE</span><span>Deterministic constraints in conversational commerce</span><span class="plus" aria-hidden="true">↗</span></a>
-<a class="note-row" href="/notes/#reinforcement"><span class="note-category">EXPLORATION</span><span>Reinforcement learning and adaptive decisions</span><span class="plus" aria-hidden="true">↗</span></a>
-</div>
-<a class="all-projects" href="/notes/">Explore the technical reflections <span>↗</span></a>
-</section>
-<section class="shell chapter" id="experiments">
-<div class="section-head"><div><p class="eyebrow">Experiments</p><h2>Ideas in action.</h2></div><p>Three small simulations of the decisions behind my learning projects, using made-up examples.</p></div>
-<div class="experiments-grid">
-<article class="experiment featured">
-<div class="exp-text"><p class="kicker">PERSONALISATION / LANGUAGE MODELS</p><h3>MyVoice</h3><p>Can a model adapt to someone’s writing style without inventing facts?</p><a class="under" href="/projects/myvoice/">Read the case study ↗</a></div>
-<div class="demo voice">
-<div class="demo-head"><span>Style transfer sandbox</span></div>
-<label for="voice-prompt">Choose a drafting task</label>
-<select id="voice-prompt"><option value="update">Request a project update</option><option value="meeting">Ask to move a meeting</option><option value="feedback">Request feedback</option></select>
-<div class="options" aria-label="Writing mode"><button type="button" data-tone="plain" aria-pressed="true">Base prompt</button><button type="button" data-tone="adapted" aria-pressed="false">Style-adapted</button></div>
-<div class="demo-output" aria-live="polite"><span class="micro">EXAMPLE OUTPUT</span><p id="voice-output"></p></div>
-</div>
-</article>
-<article class="experiment">
-<div class="exp-text"><p class="kicker">COMMERCE / CONSTRAINTS</p><h3>MerchForge</h3><p>Where should an AI-driven shopping experience hand control back to deterministic code?</p><a class="under" href="/projects/merchforge/">Read the case study ↗</a></div>
-<div class="demo commerce">
-<div class="demo-head"><span>Constraint playground</span></div>
-<div class="form-grid"><label>Product<select id="product"><option>T-shirt</option><option>Mug</option><option>Tote bag</option></select></label><label>Technique<select id="technique"><option>Print</option><option>Embroidery</option></select></label></div>
-<div class="flowline"><span>Intent</span><span>→</span><span>Rules</span><span>→</span><span id="validation-step">Result</span></div>
-<div class="demo-output validation" aria-live="polite"><strong id="merch-result"></strong><p id="merch-detail"></p></div>
-</div></article>
-<article class="experiment">
-<div class="exp-text"><p class="kicker">AGENTS / RELIABILITY</p><h3>Mother Load Agent</h3><p>Can separating responsibilities make a sensitive conversational workflow easier to inspect?</p><a class="under" href="/projects/motherload-companion/">Read the case study ↗</a></div>
-<div class="demo routing">
-<div class="demo-head"><span>Workflow inspector</span></div>
-<label for="scenario">Select a test case</label><select id="scenario"><option value="normal">Routine input</option><option value="blocked">Flagged input</option></select>
-<div class="route" id="route"><div data-stage="gate">Safety gate</div><div data-stage="classify">Classify</div><div data-stage="write">Reflect</div></div>
-<div class="demo-output" aria-live="polite"><strong id="route-result"></strong><p id="route-detail"></p></div>
-<p class="tiny">Not a clinical tool.</p>
-</div></article>
-</div>
-<a class="all-projects" href="/projects/">View all projects and original case studies <span>↗</span></a>
-</section>
-<section id="playground" class="playground-section"><div class="shell chapter">
-<div class="section-head"><div><p class="eyebrow">The playground</p><h2>Same words.<br><em>Different meaning?</em></h2></div><p>How does a search system decide what is relevant? Compare a lexical baseline against a deliberately simple concept-based model.</p></div>
-<div class="retrieval-lab">
-<div class="retrieval-controls">
-<p class="lab-label">Try a search</p>
-<label for="retrieval-query">Your query</label>
-<input id="retrieval-query" type="search" value="How do I validate a design with software rules?" maxlength="160" autocomplete="off">
-<div class="query-examples" aria-label="Example searches"><button data-query="How do I validate a design with software rules?">Same words</button><button data-query="How can I check if a product choice is valid?">Same idea, different words</button><button data-query="How can I find related text?">Another one</button></div>
-<fieldset class="method"><legend>Compare retrieval methods</legend><label><input type="radio" name="retrieval-method" value="lexical" checked> TF-IDF <small>Shared words, weighted by rarity</small></label><label><input type="radio" name="retrieval-method" value="concept"> Concept matching <small>Manually defined synonym groups</small></label></fieldset>
-<p id="retrieval-explanation" class="method-explanation"></p>
-</div>
-<div class="retrieval-results"><div class="retrieval-head"><span>Ranked sample passages</span><span>Cosine similarity · 0–1</span></div><ol id="retrieval-ranking" aria-live="polite"></ol></div>
-</div>
-</div></section>
-<section class="shell chapter" id="work">
-<div class="section-head"><div><p class="eyebrow">Professional work</p><h2>Experience, applied.</h2></div><p>Leading cross-functional teams through complex technical problems and turning research into product decisions.</p></div>
-<div id="experience" class="work-list"><p>Loading experience…</p></div>
-<div class="work-closing"><div><h3>What I'm exploring</h3><ul id="exploring"></ul></div><div><h3>How I work</h3><ul id="process"></ul></div></div>
-</section>
-</main>
-<footer class="shell lab-footer"><div><a class="wordmark" href="/">Laura<span>.</span> Barbosa</a><p>Product, AI and technical exploration.</p></div><div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a></div><a href="#main" class="under">Back to top ↑</a></footer>
-<script type="module" src="/scripts/lab.js"></script>
-<script type="module" src="/scripts/retrieval.js"></script>
-</body></html>
+<section id="end" hidden><div><h2 id="score" tabindex="-1">Laura Barbosa</h2><p id="verdict">Essays, experiments and open questions about AI.</p>
+<ul>
+<li><a href="/thoughts/shopping-bot/">Why Does a Shopping Bot Know Python?</a></li>
+<li><a href="/thoughts/building-with-ai/">Building with AI Is Easy. Building AI for the Real World Is Hard.</a></li>
+<li><a href="/projects/myvoice/">MyVoice, a small model that writes like me</a></li>
+<li><a href="/notes/">Questions I’m working on</a></li>
+<li><a href="/playground/">Playground</a></li>
+<li><a href="/work/">My work</a></li>
+</ul><button id="again" class="go" type="button">Play again</button>
+<p class="out"><a href="mailto:lauragiuffridabarbosa@gmail.com">Get in touch</a><a href="https://github.com/giuffridait">GitHub</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn</a><a href="https://x.com/laurbarbos">X</a></p></div></section>
+<script>{
+// old links to sections of the previous homepage
+const moved={'#work':'/work/','#experiments':'/playground/','#playground':'/playground/#playground','#notebook':'/notes/'}[location.hash];if(moved)location.replace(moved);
+// me: 0 or 1 is the half that Laura wrote; -1 means neither
+const rounds=[
+{q:['Small things that really made a difference.','The success of the software is only part of the equation.'],me:0,say:'It’s about rattling screws and bad cables. The other line was cut from the same essay, for sounding like AI.',to:['/thoughts/building-with-ai/','Read the essay']},
+{q:['When an AI product fails publicly, the consequences ripple across leadership, support and engineering.','Every PM knows what happens next: the leadership ping, the customer escalation calls, the rollback messages to engineering.'],me:1,say:'She’s a PM. She knows that ping.',to:['/thoughts/shopping-bot/','Read the essay']},
+{q:['Small language models offer a compelling balance of efficiency and performance.','I really like this idea of bringing the huge to small.'],me:1,say:'Nobody has ever really liked “a compelling balance”.',to:['/notes/','See her questions']},
+{q:['Could we cheaply render the physical world as neatly as we can in software?','Perhaps the next challenge isn’t how quickly AI can build something, but how well it can understand the world.'],me:0,say:'“Not this, but that” is a favourite AI ending. Laura stopped at the question.',to:['/thoughts/building-with-ai/','Read the essay']},
+{q:['i’m sorry but i’m going out with a friend this sat. so i wont be around.','I’m sorry I can’t make it this Saturday as I have a commitment that’s come up unexpectedly.'],me:-1,by:['MyVoice wrote this','An ordinary AI model wrote this'],say:'It was a trick. The first is MyVoice, a small model Laura trained on her own emails. She never mentioned a friend.',to:['/projects/myvoice/','Meet MyVoice']}];
+const $=i=>document.getElementById(i),P=$('pair'),H=[...P.children];let n=0,res=[],open=true;
+const dots=()=>$('dots').innerHTML=rounds.map((_,i)=>`<i class="${i<res.length?(res[i]?'y':'n'):i===n?'now':''}"></i>`).join('');
+function show(){open=true;P.className='';H.forEach((h,i)=>{h.className='half';h.querySelector('q').textContent=rounds[n].q[i];h.querySelector('small').textContent=''});
+  $('say').textContent=n?`Round ${n+1} of ${rounds.length}`:'One of these is hers. The other is AI. Usually.';$('none').hidden=false;$('next').hidden=true;dots()}
+function pick(i){if(!open)return;open=false;const r=rounds[n],ok=i===r.me;res.push(ok);
+  H.forEach((h,j)=>{const mine=r.me<0?j===0:j===r.me;h.classList.add(mine?'win':'lose');h.querySelector('small').textContent=r.by?r.by[j]:mine?'Laura wrote this':'AI wrote this'});
+  P.className='done';const s=$('say');s.textContent=(ok?'Yes! ':'No! ')+r.say+' ';const a=document.createElement('a');a.href=r.to[0];a.textContent=r.to[1];s.append(a);
+  $('none').hidden=true;$('next').hidden=false;$('next').textContent=n===rounds.length-1?'See my score':'Next';dots();$('next').focus({preventScroll:true})}
+const keep=v=>{try{localStorage.setItem('seen-game',v)}catch{}};
+function finish(skipped){const k=res.filter(Boolean).length;keep('1');$('game').hidden=true;$('end').hidden=false;$('end').className=skipped?'home':'';$('score').textContent=skipped?'Laura Barbosa':`${k} of ${rounds.length}`;$('again').textContent=skipped?'Play “Which one did Laura write?”':'Play again';
+  $('verdict').textContent=skipped?'Essays, experiments and open questions about AI.':k===5?'You’d know her anywhere. Even when it isn’t her.':k>=3?'You can hear her. Read a bit more and you’ll never miss.':'AI fooled you. Here is what she really sounds like:';scrollTo(0,0);$('score').focus({preventScroll:true})}
+H.forEach((h,i)=>h.addEventListener('click',()=>pick(i)));
+$('none').addEventListener('click',()=>pick(-1));
+$('next').addEventListener('click',()=>{if(++n<rounds.length)show();else finish(false)});
+$('skip').addEventListener('click',()=>finish(true));
+$('again').addEventListener('click',()=>{n=0;res=[];$('end').hidden=true;$('game').hidden=false;show()});
+show();
+// people who have played or skipped before land on the plain page
+let seen;try{seen=localStorage.getItem('seen-game')}catch{}if(seen)finish(true);
+}</script></body></html>

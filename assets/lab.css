@@ -102,5 +102,7 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}
 
 .essay-feature + .essay-feature{margin-top:18px}
 
+.lab .page-title{font:400 clamp(42px,6vw,72px)/1.02 "DM Serif Display",Georgia,serif;letter-spacing:-.035em;margin:0}
+
 /* THE PALETTE: every colour on the site is set here. */
 :root{--paper:#fdf4f4;--surface:#fffafa;--green-dark:#3a0f2b;--green:#3a0f2b;--muted:#6d4a5f;--cobalt:#7a1f4f;--accent-dark:#5c153a;--orange:#f2603f;--rust:#7a1f4f;--lime:#ffc9c2;--tint:#f9e1e3;--tint-line:#e6bcc4;--line:#ecd3d6;--on-accent:#ffe9e6}

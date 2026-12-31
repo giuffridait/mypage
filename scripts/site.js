@@ -6,12 +6,12 @@ export async function loadJSON(path) {
   return response.json();
 }
 
-// Same four sections on every page. The homepage header in index.html mirrors this list.
+// Same four sections on every page.
 const sections = [
   ["thoughts", "/thoughts/", "Wondering Thoughts"],
   ["notes", "/notes/", "Technical Reflections"],
-  ["projects", "/#experiments", "Playground"],
-  ["work", "/#work", "Work"]
+  ["projects", "/playground/", "Playground"],
+  ["work", "/work/", "Work"]
 ];
 
 export function renderHeader(active) {
