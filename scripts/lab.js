@@ -1,4 +1,3 @@
-import {loadJSON} from "/scripts/site.js";
 const $ = id => document.getElementById(id);
 const voiceExamples = {
   update: ["Please provide an update on the project and any current blockers.", "Hey, how are we looking on the project? Anything blocking us?"],
@@ -36,12 +35,3 @@ function renderRoute(){
  $("route-detail").textContent=blocked?"The simulated gate stops downstream stages.":"The simulated gate passes; classification and reflection stages can proceed.";
 }
 $("scenario").addEventListener("change",renderRoute);renderRoute();
-
-const element=(tag,text,className)=>{const e=document.createElement(tag);e.textContent=text;if(className)e.className=className;return e};
-try{
- const profile=await loadJSON("/content/profile.json");
- $("experience").replaceChildren(...profile.experience.map(item=>{const row=element("article","","work-row");row.append(element("h3",item.title),element("p",item.role,"role"),element("p",item.description));return row}));
- $("exploring").replaceChildren(...profile.currentlyExploring.map(t=>element("li",t)));
- $("process").replaceChildren(...profile.craftProcess.map(t=>element("li",t)));
- $("socials").replaceChildren(...profile.socials.map(s=>{const a=element("a",s.label+" ↗");a.href=s.href;return a}));
-}catch(error){$("experience").replaceChildren(element("p","Experience could not load. Please try refreshing or visit LinkedIn."));console.error(error)}

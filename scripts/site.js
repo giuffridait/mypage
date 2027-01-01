@@ -6,12 +6,12 @@ export async function loadJSON(path) {
   return response.json();
 }
 
-// Same four sections on every page. The homepage header in index.html mirrors this list.
+// Same four sections on every page.
 const sections = [
   ["thoughts", "/thoughts/", "Wondering Thoughts"],
   ["notes", "/notes/", "Technical Reflections"],
-  ["projects", "/#experiments", "Playground"],
-  ["work", "/#work", "Work"]
+  ["projects", "/playground/", "Playground"],
+  ["work", "/work/", "Work"]
 ];
 
 export function renderHeader(active) {
@@ -31,7 +31,7 @@ export function renderFooter() {
   footer.className = "shell lab-footer";
   footer.innerHTML = `
     <div><a class="wordmark" href="/">Laura<span>.</span> Barbosa</a><p>Product, AI and technical exploration.</p></div>
-    <div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a><a href="https://x.com/laurbarbos">X ↗</a></div>
+    <div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a></div>
   `;
 }
 
