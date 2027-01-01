@@ -16,9 +16,12 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--coral);outline-offset:-6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #game{height:100dvh;display:flex;flex-direction:column}
-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;min-height:68px}
+header{padding:8px 20px 14px}
+.who{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #ecd3d6;margin-bottom:12px}
+.who strong{font:400 21px/1.2 "DM Serif Display",Georgia,serif}
+.intro{display:grid;grid-template-columns:1fr auto;gap:5px 24px;align-items:center}#about{margin:0;max-width:60ch;grid-column:1}#dots{grid-column:2;grid-row:1}
 h1{font:400 clamp(23px,3vw,34px)/1.1 "DM Serif Display",Georgia,serif;margin:0}
-#dots{display:flex;gap:7px;margin-top:9px}
+#dots{display:flex;gap:7px;}
 #dots i{width:11px;height:11px;border-radius:50%;border:2px solid var(--plum)}
 #dots .now{background:var(--plum)}#dots .y{background:var(--coral);border-color:var(--coral)}#dots .n{background:var(--pink);border-color:var(--pink)}
 #pair{flex:1;display:flex;min-height:0}
@@ -43,10 +46,12 @@ footer{padding:12px 20px max(14px,env(safe-area-inset-bottom));min-height:104px;
 #end .go{background:var(--coral);color:#2b0a1f}
 #end .out{display:flex;flex-wrap:wrap;gap:6px 26px;margin:30px 0 0;font-size:16px}#end .out a{padding:10px 0}
 [hidden]{display:none!important}
-@media(max-width:760px){#pair{flex-direction:column}#say{flex-basis:100%}footer{min-height:150px;align-content:center}}
+@media(max-width:760px){.intro{gap:5px 12px}#about{grid-column:1/-1;font-size:15px;line-height:1.4}.half{padding:16px 20px;gap:10px}#pair{flex-direction:column}#say{flex-basis:100%}footer{min-height:150px;align-content:center}}
+@media(max-width:760px) and (max-height:660px){.half{padding:10px 20px;gap:6px}.half q{font-size:22px}.done .lose q{font-size:17px}}
 </style></head><body>
 <section id="game">
-<header><div><h1 id="ask">Which one did Laura write?</h1><div id="dots" aria-hidden="true"></div></div><button id="skip" class="link" type="button">Skip the game</button></header>
+<header><div class="who"><strong>Laura Barbosa</strong><button id="skip" class="link" type="button">Skip the game</button></div>
+<div class="intro"><h1 id="ask">Hi, I’m Laura. Which of these did I write?</h1><p id="about">I’m a product manager who builds with AI and writes about it. One sentence is mine, the other is AI.</p><div id="dots" aria-hidden="true"></div></div></header>
 <div id="pair"><button class="half" type="button"><q></q><small></small></button><button class="half" type="button"><q></q><small></small></button></div>
 <footer><p id="say" role="status"></p><button id="none" class="link" type="button">Neither of them</button><button id="next" class="go" type="button" hidden>Next</button></footer>
 </section>
@@ -63,24 +68,24 @@ footer{padding:12px 20px max(14px,env(safe-area-inset-bottom));min-height:104px;
 <script>{
 // old links to sections of the previous homepage
 const moved={'#work':'/work/','#experiments':'/playground/','#playground':'/playground/#playground','#notebook':'/notes/'}[location.hash];if(moved)location.replace(moved);
-// me: 0 or 1 is the half that Laura wrote; -1 means neither
+// me: 0 or 1 is the half that I wrote; -1 means neither
 const rounds=[
 {q:['Small things that really made a difference.','The success of the software is only part of the equation.'],me:0,say:'It’s about rattling screws and bad cables. The other line was cut from the same essay, for sounding like AI.',to:['/thoughts/building-with-ai/','Read the essay']},
-{q:['When an AI product fails publicly, the consequences ripple across leadership, support and engineering.','Every PM knows what happens next: the leadership ping, the customer escalation calls, the rollback messages to engineering.'],me:1,say:'She’s a PM. She knows that ping.',to:['/thoughts/shopping-bot/','Read the essay']},
-{q:['Small language models offer a compelling balance of efficiency and performance.','I really like this idea of bringing the huge to small.'],me:1,say:'Nobody has ever really liked “a compelling balance”.',to:['/notes/','See her questions']},
-{q:['Could we cheaply render the physical world as neatly as we can in software?','Perhaps the next challenge isn’t how quickly AI can build something, but how well it can understand the world.'],me:0,say:'“Not this, but that” is a favourite AI ending. Laura stopped at the question.',to:['/thoughts/building-with-ai/','Read the essay']},
-{q:['i’m sorry but i’m going out with a friend this sat. so i wont be around.','I’m sorry I can’t make it this Saturday as I have a commitment that’s come up unexpectedly.'],me:-1,by:['MyVoice wrote this','An ordinary AI model wrote this'],say:'It was a trick. The first is MyVoice, a small model Laura trained on her own emails. She never mentioned a friend.',to:['/projects/myvoice/','Meet MyVoice']}];
+{q:['When an AI product fails publicly, the consequences ripple across leadership, support and engineering.','Every PM knows what happens next: the leadership ping, the customer escalation calls, the rollback messages to engineering.'],me:1,say:'I’m a PM. I know that ping.',to:['/thoughts/shopping-bot/','Read the essay']},
+{q:['Small language models offer a compelling balance of efficiency and performance.','I really like this idea of bringing the huge to small.'],me:1,say:'Nobody has ever really liked “a compelling balance”.',to:['/notes/','See my questions']},
+{q:['Could we cheaply render the physical world as neatly as we can in software?','Perhaps the next challenge isn’t how quickly AI can build something, but how well it can understand the world.'],me:0,say:'“Not this, but that” is a favourite AI ending. I stopped at the question.',to:['/thoughts/building-with-ai/','Read the essay']},
+{q:['i’m sorry but i’m going out with a friend this sat. so i wont be around.','I’m sorry I can’t make it this Saturday as I have a commitment that’s come up unexpectedly.'],me:-1,by:['MyVoice wrote this','An ordinary AI model wrote this'],say:'It was a trick. The first is MyVoice, a small model I trained on my own emails. I never mentioned a friend.',to:['/projects/myvoice/','Meet MyVoice']}];
 const $=i=>document.getElementById(i),P=$('pair'),H=[...P.children];let n=0,res=[],open=true;
 const dots=()=>$('dots').innerHTML=rounds.map((_,i)=>`<i class="${i<res.length?(res[i]?'y':'n'):i===n?'now':''}"></i>`).join('');
 function show(){open=true;P.className='';H.forEach((h,i)=>{h.className='half';h.querySelector('q').textContent=rounds[n].q[i];h.querySelector('small').textContent=''});
-  $('say').textContent=n?`Round ${n+1} of ${rounds.length}`:'One of these is hers. The other is AI. Usually.';$('none').hidden=false;$('next').hidden=true;dots()}
+  $('ask').textContent=n?'Which one did I write?':'Hi, I’m Laura. Which of these did I write?';$('about').hidden=n>0;$('say').textContent=n?`Round ${n+1} of ${rounds.length}`:'Tap the one you think is mine.';$('none').hidden=false;$('next').hidden=true;dots()}
 function pick(i){if(!open)return;open=false;const r=rounds[n],ok=i===r.me;res.push(ok);
-  H.forEach((h,j)=>{const mine=r.me<0?j===0:j===r.me;h.classList.add(mine?'win':'lose');h.querySelector('small').textContent=r.by?r.by[j]:mine?'Laura wrote this':'AI wrote this'});
+  H.forEach((h,j)=>{const mine=r.me<0?j===0:j===r.me;h.classList.add(mine?'win':'lose');h.querySelector('small').textContent=r.by?r.by[j]:mine?'I wrote this':'AI wrote this'});
   P.className='done';const s=$('say');s.textContent=(ok?'Yes! ':'No! ')+r.say+' ';const a=document.createElement('a');a.href=r.to[0];a.textContent=r.to[1];s.append(a);
   $('none').hidden=true;$('next').hidden=false;$('next').textContent=n===rounds.length-1?'See my score':'Next';dots();$('next').focus({preventScroll:true})}
 const keep=v=>{try{localStorage.setItem('seen-game',v)}catch{}};
-function finish(skipped){const k=res.filter(Boolean).length;keep('1');$('game').hidden=true;$('end').hidden=false;$('end').className=skipped?'home':'';$('score').textContent=skipped?'Laura Barbosa':`${k} of ${rounds.length}`;$('again').textContent=skipped?'Play “Which one did Laura write?”':'Play again';
-  $('verdict').textContent=skipped?'Essays, experiments and open questions about AI.':k===5?'You’d know her anywhere. Even when it isn’t her.':k>=3?'You can hear her. Read a bit more and you’ll never miss.':'AI fooled you. Here is what she really sounds like:';scrollTo(0,0);$('score').focus({preventScroll:true})}
+function finish(skipped){const k=res.filter(Boolean).length;keep('1');$('game').hidden=true;$('end').hidden=false;$('end').className=skipped?'home':'';$('score').textContent=skipped?'Laura Barbosa':`${k} of ${rounds.length}`;$('again').textContent=skipped?'Play “Which one did I write?”':'Play again';
+  $('verdict').textContent=skipped?'Essays, experiments and open questions about AI.':k===5?'You’d know me anywhere. Even when it isn’t me.':k>=3?'You’re getting to know me. Read a bit more and you’ll never miss.':'AI fooled you. Here is what I really sound like:';scrollTo(0,0);$('score').focus({preventScroll:true})}
 H.forEach((h,i)=>h.addEventListener('click',()=>pick(i)));
 $('none').addEventListener('click',()=>pick(-1));
 $('next').addEventListener('click',()=>{if(++n<rounds.length)show();else finish(false)});
