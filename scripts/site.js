@@ -31,7 +31,7 @@ export function renderFooter() {
   footer.className = "shell lab-footer";
   footer.innerHTML = `
     <div><a class="wordmark" href="/">Laura<span>.</span> Barbosa</a><p>Product, AI and technical exploration.</p></div>
-    <div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a><a href="https://x.com/laurbarbos">X ↗</a></div>
+    <div id="socials"><a href="https://github.com/giuffridait">GitHub ↗</a><a href="https://www.linkedin.com/in/laura-barbosa-a33b9614/">LinkedIn ↗</a></div>
   `;
 }
 
