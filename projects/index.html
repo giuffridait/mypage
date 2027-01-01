@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Projects | Laura Barbosa</title>
+    <meta name="description" content="Personal projects built to explore applied AI and product architecture." />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -14,34 +15,64 @@
       <div class="container">
         <h1 class="section-title">Selected experiments</h1>
         <p class="page-intro">Personal projects built to explore applied AI and product architecture. These are learning prototypes, often developed with LLM coding assistance.</p>
-        <div class="cards" id="project-cards"></div>
+        <div class="cards" id="project-cards"><a class="card" href="/projects/myvoice/">
+              <div class="meta">
+                <span class="tag">Experiment</span>
+              </div>
+              <h3>MyVoice</h3>
+              <p>Can a small language model learn an individual's writing style without losing factual reliability?</p>
+              <div class="meta">
+                <span class="tag">QLoRA</span><span class="tag">Small language models</span><span class="tag">Evaluation</span>
+              </div>
+            </a>
+            <a class="card" href="/projects/motherload-companion/">
+              <div class="meta">
+                <span class="tag">Prototype</span>
+              </div>
+              <h3>Mother Load Agent</h3>
+              <p>A quiet companion for the invisible load of early postpartum life.</p>
+              <div class="meta">
+                <span class="tag">Agentic</span><span class="tag">Companion</span><span class="tag">Safety</span>
+              </div>
+            </a>
+            <a class="card" href="/projects/merchforge/">
+              <div class="meta">
+                <span class="tag">Prototype</span>
+              </div>
+              <h3>MerchForge</h3>
+              <p>Can a conversational interface guide users towards a valid customised merchandise product?</p>
+              <div class="meta">
+                <span class="tag">Conversational commerce</span><span class="tag">Structured outputs</span><span class="tag">Business constraints</span>
+              </div>
+            </a>
+            <a class="card" href="/projects/expenses-leave-calculator/">
+              <div class="meta">
+                <span class="tag">MVP</span>
+              </div>
+              <h3>Policy-Driven Maternity Leave Calculator</h3>
+              <p>State-by-state leave rules make income planning opaque and stressful.</p>
+              <div class="meta">
+                <span class="tag">Policy</span><span class="tag">Calculator</span><span class="tag">US States</span>
+              </div>
+            </a>
+            <a class="card" href="/projects/vibe-coded-portfolio/">
+              <div class="meta">
+                <span class="tag">Live</span>
+              </div>
+              <h3>Vibe-Coded Portfolio Website</h3>
+              <p>A quiet portfolio that makes outcomes easy to scan.</p>
+              <div class="meta">
+                <span class="tag">Portfolio</span><span class="tag">Editorial</span><span class="tag">Static</span>
+              </div>
+            </a></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { loadJSON, renderHeader, renderFooter, createTagList } from "/scripts/site.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
       renderHeader("projects");
       renderFooter();
-
-      const data = await loadJSON("/content/projects.json");
-      const cards = document.getElementById("project-cards");
-      cards.innerHTML = data.projects
-        .map(
-          (project) => `
-            <a class="card" href="/projects/${project.id}/">
-              <div class="meta">
-                <span class="tag">${project.status}</span>
-              </div>
-              <h3>${project.title}</h3>
-              <p>${project.oneLineProblem}</p>
-              <div class="meta">
-                ${createTagList(project.tags)}
-              </div>
-            </a>
-          `
-        )
-        .join("");
     </script>
   </body>
 </html>

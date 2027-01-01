@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Vibe-Coded Portfolio Website | Projects</title>
+    <meta name="description" content="A quiet portfolio that makes outcomes easy to scan." />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -13,15 +14,39 @@
     <main>
       <div class="container">
         <p class="notice"><a href="/projects/">← Back to projects</a></p>
-        <h1 class="section-title" id="project-title"></h1>
-        <div id="project-detail"></div>
+        <h1 class="section-title" id="project-title">Vibe-Coded Portfolio Website</h1>
+        <div id="project-detail"><div class="detail-section">
+      <h3>Problem</h3>
+      <p>Most personal sites bury the work under heavy visuals or vague language.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Target user</h3>
+      <p>Teams and collaborators who want a fast, clear overview of real work.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Solution (MVP scope)</h3>
+      <p>A minimal, static-first portfolio with structured content and optional narration.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Architecture (lightweight)</h3>
+      <p>Static HTML routes with JSON content, lightweight JS, and a narration stub.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Key decisions &amp; tradeoffs</h3>
+      <p>Prioritized load speed and clarity over complex interactivity; no heavy frameworks.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Next steps</h3>
+      <p>Wire a licensed TTS provider and add case study visuals.</p>
+    </div></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { renderProjectPage } from "/scripts/project-page.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
-      renderProjectPage("vibe-coded-portfolio");
+      renderHeader("projects");
+      renderFooter();
     </script>
   </body>
 </html>

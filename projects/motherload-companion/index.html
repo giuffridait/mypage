@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Motherload Companion | Projects</title>
+    <meta name="description" content="A quiet companion for the invisible load of early postpartum life." />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -13,15 +14,43 @@
     <main>
       <div class="container">
         <p class="notice"><a href="/projects/">← Back to projects</a></p>
-        <h1 class="section-title" id="project-title"></h1>
-        <div id="project-detail"></div>
+        <h1 class="section-title" id="project-title">Mother Load Agent</h1>
+        <div id="project-detail"><div class="detail-section"><h3>Development context</h3><p>AI-assisted prototype for independent learning.</p></div>
+    <div class="detail-section"><h3>What I wanted to learn</h3><p>Explore whether separating safety screening, classification and response generation makes LLM behavior easier to inspect and evaluate.</p></div>
+    <div class="detail-section">
+      <h3>Problem</h3>
+      <p>Early motherhood can involve substantial emotional and cognitive load that is hard to articulate. This experiment explores how a non-clinical reflective tool could respond without diagnosis or prescriptive advice.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Target user</h3>
+      <p>Mothers in the first postpartum year who want language and validation for what feels heavy, without judgment or medical framing.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Solution (MVP scope)</h3>
+      <p>A calm, journal-like companion that labels the emotional load using six grounded categories and returns a brief, validating response. The output avoids advice, avoids diagnosis, and focuses on making the user feel seen.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Architecture (lightweight)</h3>
+      <p>Single-line agentic flow with three nodes: Safety Gatekeeper (binary high-risk scan with early exit), Taxonomy Classifier (maps input to one of six PRD categories), and Validation Writer (quiet, minimal, non-prescriptive response). Configuration lives in JSON brains (safety.json, classifier.json, writer.json) after prototyping in the Antigravity sidebar.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Key decisions &amp; tradeoffs</h3>
+      <p>Separated safety, classification and response writing to make each stage inspectable. Constrained responses to short, non-prescriptive reflections; this is an architectural hypothesis, not a guarantee of safety.</p>
+    </div>
+    <div class="detail-section"><h3>Findings and limitations</h3><p>The prototype implements a sequential workflow with an initial safety gate. Its safety and classification quality have not been established through systematic evaluation, and a single-prompt baseline has not been benchmarked. It is not a mental health or clinical service. The hosted demo is currently unavailable.</p></div>
+    <div class="detail-section">
+      <h3>Next steps</h3>
+      <p>Compare against a single-prompt baseline, build an independent scenario suite, and evaluate post-generation safety before considering wider use.</p>
+    </div>
+    <div class="detail-section"><h3>Source code</h3><a class="text-link" href="https://github.com/giuffridait/mother_load_agent" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { renderProjectPage } from "/scripts/project-page.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
-      renderProjectPage("motherload-companion");
+      renderHeader("projects");
+      renderFooter();
     </script>
   </body>
 </html>
