@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MerchForge | Projects</title>
+    <meta name="description" content="Can a conversational interface guide users towards a valid customised merchandise product?" />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -13,15 +14,43 @@
     <main>
       <div class="container">
         <p class="notice"><a href="/projects/">← Back to projects</a></p>
-        <h1 class="section-title" id="project-title"></h1>
-        <div id="project-detail"></div>
+        <h1 class="section-title" id="project-title">MerchForge</h1>
+        <div id="project-detail"><div class="detail-section"><h3>Development context</h3><p>AI-assisted learning prototype originally built during an application to Spread Group; not a production company system.</p></div>
+    <div class="detail-section"><h3>What I wanted to learn</h3><p>Explore agentic commerce, structured outputs, tool boundaries and the relationship between probabilistic interaction and deterministic validation.</p></div>
+    <div class="detail-section">
+      <h3>Problem</h3>
+      <p>Natural-language shopping requests can be ambiguous, whereas product availability and customisation rules need reliable enforcement.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Target user</h3>
+      <p>A shopper exploring custom merchandise through a guided conversation.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Solution (MVP scope)</h3>
+      <p>A conversational product discovery and design prototype that extracts intent and guides customers through constrained choices.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Architecture (lightweight)</h3>
+      <p>LLM intent extraction and structured design generation combined with deterministic product constraints, conversational state and fallback behavior.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Key decisions &amp; tradeoffs</h3>
+      <p>Keep product availability and business rules in conventional software rather than relying on the language model to enforce them.</p>
+    </div>
+    <div class="detail-section"><h3>Findings and limitations</h3><p>The prototype illustrates a hybrid architecture. End-to-end completion rates, constraint violations and model cost have not been benchmarked.</p></div>
+    <div class="detail-section">
+      <h3>Next steps</h3>
+      <p>Create a representative task suite and measure valid completion, failure modes, latency and cost across models.</p>
+    </div>
+    <div class="detail-section"><h3>Source code</h3><a class="text-link" href="https://github.com/giuffridait/merch-builder-app" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { renderProjectPage } from "/scripts/project-page.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
-      renderProjectPage("merchforge");
+      renderHeader("projects");
+      renderFooter();
     </script>
   </body>
 </html>

@@ -48,22 +48,5 @@
     "Respect for user attention",
     "Honest, human tradeoffs"
   ],
-  "intro": "I work at the intersection of product strategy, machine learning and software — translating technical possibilities into useful, testable products.",
-  "experience": [
-    {
-      "title": "Spread Group",
-      "role": "Product · Pricing & Promotions",
-      "description": "Working on pricing and promotions platforms, commercial incentives and experimentation."
-    },
-    {
-      "title": "Avantgarde / xPAI",
-      "role": "Head of Product · Applied AI",
-      "description": "Led product development for AVAI One, working with engineering and data science teams on computer vision and applied AI products."
-    },
-    {
-      "title": "Spotcap",
-      "role": "Head of Product · Fintech",
-      "description": "Progressed from senior product management to leading product in a technology-driven lending business."
-    }
-  ]
+  "intro": "I work at the intersection of product strategy, machine learning and software — translating technical possibilities into useful, testable products."
 }

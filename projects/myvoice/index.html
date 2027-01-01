@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MyVoice | Projects</title>
+    <meta name="description" content="Can a small language model learn an individual&#x27;s writing style without losing factual reliability?" />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -13,15 +14,42 @@
     <main>
       <div class="container">
         <p class="notice"><a href="/projects/">← Back to projects</a></p>
-        <h1 class="section-title" id="project-title"></h1>
-        <div id="project-detail"></div>
+        <h1 class="section-title" id="project-title">MyVoice</h1>
+        <div id="project-detail"><div class="detail-section"><h3>Development context</h3><p>AI-assisted implementation; independent applied-learning experiment. No public dataset or model download is offered here.</p></div>
+    <div class="detail-section"><h3>What I wanted to learn</h3><p>Understand model adaptation, data preparation, quantization, and how fine-tuning compares with retrieval-based personalisation.</p></div>
+    <div class="detail-section">
+      <h3>Problem</h3>
+      <p>Personalised drafting requires adapting tone without inventing details or exposing private correspondence.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Target user</h3>
+      <p>An individual exploring a private, locally runnable writing assistant.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Solution (MVP scope)</h3>
+      <p>An experimental pipeline for cleaning historical writing, generating synthetic instructions, fine-tuning a small language model and running it locally.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Architecture (lightweight)</h3>
+      <p>Email preparation and redaction → synthetic instruction–response pairs → QLoRA adaptation of Qwen3-4B-Instruct → quantized local inference.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Key decisions &amp; tradeoffs</h3>
+      <p>Use parameter-efficient fine-tuning on consumer-accessible hardware; mask instruction tokens in the training loss and test whether style can transfer to unfamiliar requests.</p>
+    </div>
+    <div class="detail-section"><h3>Findings and limitations</h3><p>Initial interactive testing highlighted possible unsupported details and degraded rewriting behavior. These observations are qualitative, not benchmark results. Training data and model artifacts remain a privacy concern; no personal correspondence is shared here.</p></div>
+    <div class="detail-section">
+      <h3>Next steps</h3>
+      <p>Audit data privacy and split integrity, establish a held-out evaluation suite, and compare base prompting, retrieval, QLoRA and their combination.</p>
+    </div></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { renderProjectPage } from "/scripts/project-page.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
-      renderProjectPage("myvoice");
+      renderHeader("projects");
+      renderFooter();
     </script>
   </body>
 </html>

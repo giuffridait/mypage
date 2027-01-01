@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Expenses & Leave Calculator | Projects</title>
+    <meta name="description" content="State-by-state leave rules make income planning opaque and stressful." />
     <link rel="stylesheet" href="/assets/styles.css" /><link rel="stylesheet" href="/assets/lab.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -13,15 +14,43 @@
     <main>
       <div class="container">
         <p class="notice"><a href="/projects/">← Back to projects</a></p>
-        <h1 class="section-title" id="project-title"></h1>
-        <div id="project-detail"></div>
+        <h1 class="section-title" id="project-title">Policy-Driven Maternity Leave Calculator</h1>
+        <div id="project-detail"><div class="detail-section">
+      <h3>Problem</h3>
+      <p>Parents planning maternity leave struggle to estimate time off and income impact because US state rules vary, benefits include caps and eligibility constraints, and existing calculators are either generic or too complex.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Target user</h3>
+      <p>Expecting parents in the US who want clear, deterministic estimates and a transparent explanation of what drives the gap.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Solution (MVP scope)</h3>
+      <p>A stateless calculator that resolves state policy defaults, applies caps, and returns a paid vs unpaid timeline, cashflow gap, assumptions, and next checks. The results are exportable to pdf. Optional narration is feature-flagged and never changes numbers.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Architecture (lightweight)</h3>
+      <p>Modular calculation pipeline: resolve scenario defaults, validate and apply caps, compute timeline and cashflow, then generate structured explanations. Policy configs live in a US-first directory with a generic fallback and one fully implemented state.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Key decisions &amp; tradeoffs</h3>
+      <p>Keep logic pure and testable in a domain layer; no accounts or persistence; LLM narration is optional and post-processed with number allowlists to prevent hallucinated figures.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Next steps</h3>
+      <p>Ship US-GENERIC plus one real state policy, add unit tests for caps and timelines, and expand states via config-only additions.</p>
+    </div>
+    <div class="detail-section">
+      <h3>Demo / Link</h3>
+      <a href="https://leave-planner-beta.vercel.app" target="_blank" rel="noreferrer">https://leave-planner-beta.vercel.app</a>
+    </div></div>
       </div>
     </main>
     <footer class="footer"></footer>
     <script type="module">
-      import { renderProjectPage } from "/scripts/project-page.js";
+      import { renderHeader, renderFooter } from "/scripts/site.js";
 
-      renderProjectPage("expenses-leave-calculator");
+      renderHeader("projects");
+      renderFooter();
     </script>
   </body>
 </html>
